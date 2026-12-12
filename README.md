@@ -52,6 +52,13 @@
   <img src="./profile/top-langs.svg" alt="Most used languages" width="41%">
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ghostshreyash/ghostshreyash/output/snake-light.svg">
+    <img src="https://raw.githubusercontent.com/ghostshreyash/ghostshreyash/output/snake.svg" alt="A snake eating the contribution graph">
+  </picture>
+</p>
+
 ## `$ ghostd --handshake`
 
 <p>
