@@ -1,49 +1,62 @@
-# 💫 About Me:
-👋 Hi there!<br><br>I'm **Shreyash Gupta**, a tech enthusiast and a passionate Full Stack Developer. I specialize in building intuitive and responsive web applications while also diving deep into backend technologies. With a focus on real-world problem-solving, I continuously work on enhancing my skills and contributing to impactful projects.<br><br>🚀 **What I Do**<br><br>Web Developer: I create visually appealing and highly functional web experiences using modern tools like HTML, CSS, JavaScript, TypeScript, TailwindCSS, MUI, and ShadCN.<br>Backend Developer: Proficient in Python, MySQL, and Node.js, building robust and scalable backend solutions.<br>Collaborator: I enjoy working in teams, bringing ideas to life, and learning through collaboration.<br><br>🌱 **Always Learning**<br><br>Currently, I’m honing my skills in frontend frameworks and backend development while exploring new technologies. I'm always looking to contribute to open-source projects and collaborate with fellow developers.<br><br>🎯 **Looking Ahead**<br>I’m eager to work on innovative projects, collaborate with other developers, and continue expanding my knowledge in full-stack development. Let’s build something extraordinary together!
+<picture>
+  <source media="(max-width: 600px)" srcset="./profile/hero-narrow.svg">
+  <img src="./profile/hero.svg" width="100%" alt="A terminal boots ghostd, then prints: Shreyash Gupta, full-stack engineer, SDK author, RAG plumber, infra wrangler, part-time game dev">
+</picture>
 
----
-
-## 🌐 Socials:
-[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/ghostshreyash) 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shreyash-gupta1/)
-[![Email](https://img.shields.io/badge/Email-red?logo=gmail&logoColor=white)](mailto:shreyashgupta125@gmail.com)
-
----
-
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) 
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) 
-![MUI](https://img.shields.io/badge/material%20ui-%230081CB.svg?style=for-the-badge&logo=material-ui&logoColor=white)
-![ShadCN](https://img.shields.io/badge/shadcn-%23000000.svg?style=for-the-badge) 
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) 
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) 
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-# 📊 GitHub Stats:
 <p align="center">
-  <img src="./profile/streak.svg" alt="GitHub streak" width="70%"/>
-</p>
-<p align="center">
-  <img src="./profile/stats.svg" alt="GitHub stats" width="49%"/>
-  <img src="./profile/top-langs.svg" alt="Most used languages" width="41%"/>
+  <b>I read the source before the docs, and the changelog before the hype.</b><br>
+  <sub>Frontend intern in 2024. Now I own the whole path: schema, API, SDK, UI, server, and the 2 a.m. pager.</sub>
 </p>
 
----
+<br>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+## `$ man ghostshreyash`
 
----
+<picture>
+  <source media="(max-width: 600px)" srcset="./profile/man-narrow.svg">
+  <img src="./profile/man.svg" width="100%" alt="Manual page for ghostshreyash: a full-stack engineer that runs quietly in the background. Options: frontend (React, Vite, Tailwind, shadcn/ui), backend (Express, Hono, Prisma, Postgres, Mongo, Redis, WebSockets), ai (RAG on pgvector, LangChain, OpenAI and Claude, agent tooling), infra (EC2, nginx, pm2, Docker, GitHub Actions), gamedev (Unity 6 and Capacitor).">
+</picture>
 
-![](https://komarev.com/ghpvc/?username=ghostshreyash&style=flat&color=blue&label=Profile+views)
+## `$ git log --graph ~/shipped`
 
-<img src="https://raw.githubusercontent.com/ghostshreyash/ghostshreyash/output/snake.svg?palette=github-dark" alt="Snake animation" />
+<picture>
+  <source media="(max-width: 600px)" srcset="./profile/gitlog-narrow.svg">
+  <img src="./profile/gitlog.svg" width="100%" alt="git log of shipped work: a RAG engine on Bun, Hono, LangChain and Postgres with pgvector; a request-signing auth gateway; client SDKs published to npm; usage and cost metering across 4 services; a multi-tenant HRMS and payroll SaaS with Postgres row-level security. Side quests: a multiplayer card game over a phone hotspot, a Unity 6 idle dungeon game, and an offline Windows app for a vehicle dealership. First commit: joined as a frontend intern.">
+</picture>
 
+## `$ ghostd --radar`
 
+<picture>
+  <source media="(max-width: 600px)" srcset="./profile/radar-narrow.svg">
+  <img src="./profile/radar.svg" width="100%" alt="Tech radar. Daily drivers: TypeScript, JavaScript, Node.js, React, Vite, Tailwind, shadcn/ui, Express, Prisma, PostgreSQL, OpenAI and Claude APIs, nginx and pm2, Vercel. Shipped to prod: Bun, Python, SQL, Hono, pgvector, MongoDB, Redis, WebSockets, Stripe, zustand and Redux, TanStack Query, RAG, LangChain, AWS, Docker, GitHub Actions. Tinkering: C#, Capacitor, Unity 6, MCP and agents. Next up: Rust, Tauri, WebGPU.">
+</picture>
+
+## `$ ghostd --now`
+
+```diff
+@@ currently running @@
++ teaching AI twins to answer from your own files, citations included
++ designing SDKs that humans and AI agents can both use without the docs
++ shipping side quests faster than I can name the repos
+- writing another todo app
+- pretending I'll stop at one more feature
+```
+
+## `$ ghostd --telemetry`
+
+<p align="center">
+  <img src="./profile/streak.svg" alt="Contribution streak" width="72%">
+</p>
+<p align="center">
+  <img src="./profile/stats.svg" alt="GitHub stats" width="49%">
+  <img src="./profile/top-langs.svg" alt="Most used languages" width="41%">
+</p>
+
+## `$ ghostd --handshake`
+
+<p>
+  <a href="https://www.linkedin.com/in/shreyash-gupta1/"><img src="https://img.shields.io/badge/linkedin-shreyash--gupta1-79c0ff?style=for-the-badge&logo=linkedin&logoColor=79c0ff&labelColor=0d1117" alt="LinkedIn: shreyash-gupta1"></a>
+  <a href="mailto:shreyashgupta125@gmail.com"><img src="https://img.shields.io/badge/mail-shreyashgupta125%40gmail.com-7ee787?style=for-the-badge&logo=gmail&logoColor=7ee787&labelColor=0d1117" alt="Email: shreyashgupta125@gmail.com"></a>
+</p>
+
+<sub>`ghostd` exited with status 0. Hand-written, no README generator was harmed.</sub>
